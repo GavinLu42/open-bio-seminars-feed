@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-12-03-paull@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Tanya Paull: Mechanisms of DNA repair and damage signaling
@@ -25,7 +25,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-zhang@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20261204T173000Z
 DTEND:20261204T183000Z
 SUMMARY:Qing Zhang: Cancer Center Seminar (title not listed)
@@ -38,7 +38,7 @@ URL:https://med.virginia.edu/events/41803
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-durocher@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Daniel Durocher: The mitotic response to DNA damage
@@ -56,7 +56,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-harris@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Reuben Harris: Carcinogen-induced DNA adducts amplify APOBEC mutage
@@ -74,7 +74,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-murray@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
 SUMMARY:Peter Murray: Intersections between macrophage redox adaptation\, c
@@ -89,7 +89,7 @@ URL:https://globalimmunotalks.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-vindigni@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20261217T170000Z
 DTEND:20261217T180000Z
 SUMMARY:Alessandro Vindigni: Understanding the Mechanisms of DNA Replicatio
@@ -106,7 +106,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-wang@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20270105T150000Z
 DTEND:20270105T160000Z
 SUMMARY:Chong Wang: Hijacking the Host Chromatin: How Epstein–Barr Virus 
@@ -121,7 +121,7 @@ URL:https://cancer.umn.edu/node/4816
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-hur@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20270121T170000Z
 DTEND:20270121T180000Z
 SUMMARY:Sun Hur: How genotoxic stress activates innate immune RNA sensors
@@ -137,7 +137,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-driscoll@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20270202T150000Z
 DTEND:20270202T160000Z
 SUMMARY:Meghan Driscoll: Quantifying 3D cancer cell morphology and dynamics
@@ -151,7 +151,7 @@ URL:https://cancer.umn.edu/node/4816
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-van-vugt@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20270204T170000Z
 DTEND:20270204T180000Z
 SUMMARY:Marcel van Vugt: Processing DNA lesions during mitosis
@@ -167,7 +167,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-zhang@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20270211T170000Z
 DTEND:20270211T180000Z
 SUMMARY:Huaiying Zhang: Phase separation in telomere maintenance of ALT can
@@ -184,7 +184,7 @@ URL:https://www.cancer.columbia.edu/research/programs/cancer-genomics-and-e
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-sedrak@open-seminar-finder
-DTSTAMP:20261221T135634Z
+DTSTAMP:20261228T135555Z
 DTSTART:20270302T150000Z
 DTEND:20270302T160000Z
 SUMMARY:Mina Sedrak: The dynamic interplay between cancer and aging: From m
@@ -196,5 +196,24 @@ DESCRIPTION:Mina Sedrak\, UCLA Health Jonsson Comprehensive Cancer Center\n
  he series page but may require a UMN login — email organizers if so.
 LOCATION:https://umn-private.zoom.us/j/98692713230
 URL:https://cancer.umn.edu/node/4816
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-keystone-tumor-host-metabolism@open-seminar-finder
+DTSTAMP:20261228T135555Z
+DTSTART:20270307T140000Z
+DTEND:20270310T220000Z
+SUMMARY:Organizers: Marcia Haigis\; Lydia Lynch: Keystone Symposium: Tumor 
+ and Host Metabolism — Integrating Molecular\, Cellular\, and Systemic In
+ teractions
+DESCRIPTION:Organizers: Marcia Haigis\; Lydia Lynch\, Harvard Medical Schoo
+ l\; Princeton University / Ludwig Institute Princeton\nKeystone Symposia 
+ · Keystone Symposia\nAccess: paid\nEvent page: https://www.keystonesympos
+ ia.org/conferences/conference-listing/meeting/P12027\nPaid\; livestream an
+ d on-demand options. Prices on Keystone's registration page\; early regist
+ ration ends 7 Jan 2027.
+LOCATION:https://www.keystonesymposia.org/conferences/conference-listing/me
+ eting/P12027
+URL:https://www.keystonesymposia.org/conferences/conference-listing/meeting
+ /P12027
 END:VEVENT
 END:VCALENDAR
